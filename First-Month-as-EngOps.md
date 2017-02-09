@@ -1,3 +1,5 @@
+## Week 1 & 2
+
 Being an EngOps tells us that you're working in a large software company which have live production software in the market and also internally developing for the next product releases. In EngOps, you are not dealing with the public facing operational, but you'll be more likely to deal with the operational of the product development. This include **maintaining the software build** (i.e. configure, compile, link) to keep passing (i.e. continuous integration), **optimizing developer productivity** especially by automation certain repetitive tasks to run the **test to ensure that the developer build (a.k.a nightly build) always passes** so it doesn't disrupt the hundred of the engineering who concurrently working for the product, provide operational **support for the product engineer team**, **integrating build** between the core, the platform, the installer, the extensions, and lastly **packaging of the product into a deliverable build** for the next stage (e.g. marketing or sales).
 
 In the first month, your main task should focus on getting **familiar with the environment, product, and tools**. You need to be familiar with some of the useful tools for operational job. It includes **scripting language** (e.g. perl, python, powershell, bash, DOS, etc.). You should briefly explore the **system environment, company policy, Active Directory, Company Security, Training, Budgeting system, management chain and key evaluation**. Depending of your level, you could try to **build the product** by the end of the first month. A good start is to **read a documentation** and keep it updated and clean. Follow each documentation, and improve when you could.
@@ -5,5 +7,7 @@ In the first month, your main task should focus on getting **familiar with the e
 Lastly, keep a **reflection journal** of what you've done in each days. So you could summarized it by the end of the month of what have you done and what you could do better for the next month. In my case, this is just the beginning of my EngOps days, more to come later.
 
 ----
+
+## Week 3
 
 On my third week of work, I am doing a self-reflection on how far have I gone, and notice that I missed one very important key. I forget to **set career goal**. Career goal is important for the direction of why you are doing what you're doing now, or else you might one day feeling lost wasting your time in a company for nothing. I am now setting my career path to become an _Architect_. I shall come back to this page again in the future to reflect how far have I progress from today as an Engineer Operations.
