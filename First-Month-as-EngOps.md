@@ -11,3 +11,13 @@ Lastly, keep a **reflection journal** of what you've done in each days. So you c
 ## Week 3
 
 On my third week of work, I am doing a self-reflection on how far have I gone, and notice that I missed one very important key. I forget to **set career goal**. Career goal is important for the direction of why you are doing what you're doing now, or else you might one day feeling lost wasting your time in a company for nothing. I am now setting my career path to become an _Architect_. I shall come back to this page again in the future to reflect how far have I progress from today as an Engineer Operations.
+
+----
+
+## Week 4
+
+In the 4th weeks, I've managed to build the product, and familiarized with the build process. There are still a lot more to know in the build environment.
+
+In a conversation with the higher manager, they share some insight about their challenges in managing people. One of the topics is about how much constraint should you give when giving them a task. The more restriction you give them, the less creative they will be, and the least they will enjoy their work. Instead give them a leeway of freedom, but knowing the limitation. In the past, I have been forcing my way of doing things for others, thus I consider my self as a person though to work with. Moving forward, this shouldn't be the case, I will leave more freedom for my colleague when passing them a task. To be more precise, instead of giving them tasks, we should now give them our objective/goal as a team to achieve. This way we no longer restrict what task need to be done, but rather what goal we should achieve.
+
+Another interesting finding is about the standard output to null vs to console doesn't have any performance differences. I'm going to further investigate my finding and write a blog post if it is worth writing later.
