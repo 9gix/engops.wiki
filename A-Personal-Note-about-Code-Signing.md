@@ -18,11 +18,11 @@ Ensure:
 ### MS Authenticode: (digital signature format)
 Coupled with an infrastructure of trusted entities to provide reliability of software source code.
 Developer include information about themselves and their code with their program via digital signature.
-
 Authenticode doesn't guarantee code is safe to run. 
 It only let users know that the publisher is participating in the trusted entities.
 Relies on PKCS#7 standard to sign executable code for supported file format (e.g. PE files)
-
+Authenticode only ensure Code Integrity (i.e. ensures detection of executable code modification), but not File Integrity (not detecting modification outside of the executable code of the file).
+It sign original content including executable code of the file with a signatures and timestamp. 
 
 
 # Reference:
