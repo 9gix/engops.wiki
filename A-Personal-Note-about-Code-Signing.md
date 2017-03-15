@@ -25,5 +25,8 @@ Authenticode only ensure Code Integrity (i.e. ensures detection of executable co
 It sign original content including executable code of the file with a signatures and timestamp. 
 
 
+## Digital Signatures
+Distribute data and assure recipients that it does indeed come from you.
+
 # Reference:
 https://msdn.microsoft.com/en-us/library/ms537361(v=vs.85).aspx
