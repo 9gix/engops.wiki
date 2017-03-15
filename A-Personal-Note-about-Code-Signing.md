@@ -1,0 +1,29 @@
+
+# Code Signing
+
+## Background:
+
+Trust the published code via Internet?
+Packaged software via DVD, USB, etc uses branding and trusted sales outlet
+Browser only warn downloaded data. no code verification.
+How to make internet a reliable medium of distribution of software???
+
+
+## Ensuring Integrity & Authenticity
+
+Ensure:
+- Authenticity: users know where the code originated.
+- Integrity: Verify code hasn't been tampered since its publication.
+
+### MS Authenticode: (digital signature format)
+Coupled with an infrastructure of trusted entities to provide reliability of software source code.
+Developer include information about themselves and their code with their program via digital signature.
+
+Authenticode doesn't guarantee code is safe to run. 
+It only let users know that the publisher is participating in the trusted entities.
+Relies on PKCS#7 standard to sign executable code for supported file format (e.g. PE files)
+
+
+
+# Reference:
+https://msdn.microsoft.com/en-us/library/ms537361(v=vs.85).aspx
