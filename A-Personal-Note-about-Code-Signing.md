@@ -34,6 +34,8 @@ Distribute data and assure recipients that it does indeed come from you.
 
 > TODO: More from https://msdn.microsoft.com/en-us/windows/hardware/drivers/install/personal-information-exchange---pfx--files
 
+> TODO: Certutil: https://technet.microsoft.com/en-us/library/cc732443(v=ws.11).aspx
+
 
 # Reference:
 https://msdn.microsoft.com/en-us/library/ms537361(v=vs.85).aspx
