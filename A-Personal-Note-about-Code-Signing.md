@@ -28,5 +28,12 @@ It sign original content including executable code of the file with a signatures
 ## Digital Signatures
 Distribute data and assure recipients that it does indeed come from you.
 
+> TODO: More from https://msdn.microsoft.com/en-us/library/ms537361(v=vs.85).aspx
+
+# Personal Information Exchange
+
+> TODO: More from https://msdn.microsoft.com/en-us/windows/hardware/drivers/install/personal-information-exchange---pfx--files
+
+
 # Reference:
 https://msdn.microsoft.com/en-us/library/ms537361(v=vs.85).aspx
